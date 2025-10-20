@@ -1,0 +1,50 @@
+/* ===== order ===== */
+
+/* mypage */
+.mypage-container .sub-tit{margin-bottom: 1.25rem;}
+.mypage-container .side-box{position: sticky;top: 0px;width: 240px;}
+.mypage-container .side-box .box-tit{margin-bottom: 1.25rem;font-size: 1.25rem;}
+.mypage-container .side-box ul li{margin-bottom: 1rem;font-size: 1.05rem;}
+.mypage-container .side-box ul li.on{font-weight: bold;}
+.mypage-container .con-box{width: 772px;}
+.mypage-container .con-box .order-box{background: #343434;margin-bottom: 1.25rem;}
+.mypage-container .con-box .order-box ul{gap: 0;padding: 1.25rem 0;}
+.mypage-container .con-box .order-box ul li{width: 25%;border-right: 1px solid #5d5d5d;padding: 0 1.25rem;font-size: 0.865rem;color: #fff;}
+.mypage-container .con-box .order-box ul li .tit:after{content: "";transform: rotate(45deg);display: inline-block;width: 5px;height: 5px;margin: 0 0 2px 5px;border-top: 1px solid rgb(160, 160, 160);border-right: 1px solid rgb(160, 160, 160);}
+.mypage-container .con-box .order-box ul li:last-child{border: none;}
+.mypage-container .con-box .order-box ul li .count{padding-top: 1rem;text-align: right;font-weight: bold;font-size: 2.25rem;color: #fff;}
+
+/* cart */
+.cart-container .sub-tit{margin-bottom: 1rem;}
+.cart-container .table-primary .sub-tit{margin: 2.25rem 0 1rem;}
+.cart-container .table-primary table tr td .input-btn-box .btn{margin: 0 auto;}
+.cart-container .table-primary table tr td .btn{margin: 0.625rem auto;}
+.cart-container .table-primary table tr td .order-book-img{position: relative;}
+.cart-container .table-primary table tr td .order-book-img .discount-10{width: 40px;height: 40px;position: absolute;top: 2%;left: 2%;background: url('/src/assets/images/ico-discount.png') no-repeat center center;background-size: 40px auto;}
+.cart-container .table-primary table tr td .book-info{position: relative;width: calc(100% - 120px);padding: 2.25rem 0.665rem 0.965rem;text-align: left;line-height: 1.2;}
+.cart-container .table-primary table tr td .book-info .title{margin-bottom: 0.425rem;font-weight: 500;font-size: 0.945rem;}
+.cart-container .table-primary table tr td .book-info .author{margin-bottom: 0.625rem;font-size: 0.752rem;color: #5d5d5d;}
+.cart-container .table-primary table tr td .book-info .price{font-size: 0.852rem;color: #000;}
+.cart-container .table-primary table tr td .book-info .btn-delete{background: #000;position: absolute;right: -1px;top: -1px;padding: 3.5px 4.5px;margin: 0;line-height: 1;}
+.cart-container .table-primary table tr td .count .num{font-weight: bold;}
+.cart-container .table-primary table tr td .count .btn{width: 2rem;height: 2rem;background: #eaeaeab8;border-radius: 50%;padding: 0.352rem;}
+.cart-container .table-primary table tr td .book-price-text{text-decoration: line-through;font-style: normal;font-weight: 400;font-size: 1rem;color: #898989;}
+.cart-container .table-primary table tr td .discount-book-price-text{font-weight: 600;font-size: 1.152rem;color: #000;}
+.cart-container .table-primary table tr td .soldout-text{font-weight: 400;color: #898989;}
+.cart-container .cart-order-info{position: sticky;top:5rem;width: 19.75rem;background: #f3f3f3;padding: 1.652rem;}
+.cart-container .cart-order-info .tit{margin-bottom: 1.652rem;font-weight: 600;font-size: 1.352rem;}
+.cart-container .cart-order-info ul{margin-bottom: 1rem;}
+.cart-container .cart-order-info ul li{display: flex;justify-content: space-between;margin-bottom: 0.752rem;font-size: 0.925rem;}
+.cart-container .cart-order-info ul li.total{margin: 1.452rem 0 0.552rem;font-weight: 700;font-size: 1.152rem;}
+.cart-container .cart-order-info ul li.text-info{margin-bottom: 1.452rem;font-size: 0.752rem;}
+.cart-container .pay-info-select ul{display: flex;width: 20rem;border: 1px solid #000;}
+.cart-container .pay-info-select ul li{width: 50%;padding: 1rem 0;text-align: center;font-size: 1rem;cursor: pointer;}
+.cart-container .pay-info-select ul li.on{background: #000;color: #fff;}
+
+/* payment */
+.payment-container{width: 480px;margin: 0 auto;text-align: center;}
+.payment-container .tit{margin-bottom: 1.525rem;font-size: 2.325rem;}
+.payment-container .text{margin: 2rem 0 4rem;line-height: 1.4;font-size: 1.025rem;}
+.payment-container .btn{margin: 0 auto;width: 180px;}
+.payment-container .payment-back-notice ul li{line-height: 1.4;font-size: 0.885rem;}
+.payment-container .payment-back-notice .text-info{line-height: 1.4;font-size: 0.865rem;}

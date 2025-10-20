@@ -1,0 +1,17 @@
+/* ===== user ===== */
+
+/* login */
+.login-container{width: 320px;margin: 0 auto;}
+.login-container .login-form{display: flex;flex-wrap: wrap;flex-direction: column;gap: 0.952rem;}
+.login-container .login-sns{width: 100%;padding: 1.75rem 0;gap: 0.25rem;}
+.login-container .login-sns li .btn img{width: 3.125rem;height: 3.125rem;}
+.login-container .login-link{padding: 2.85rem 0 0;}
+.login-container .login-link li{display: flex;flex-wrap: wrap;align-items: center;justify-content: space-between;margin-bottom: 0.38rem;}
+.login-container .login-link li span{color: #898989;}
+
+/* sign up */
+.signup-container{width: 380px;margin: 0 auto;}
+.signup-container .signup-form{display: flex;flex-wrap: wrap;flex-direction: column;gap: 0.952rem;}
+.signup-container .terms-box{margin-bottom: 1rem;}
+.signup-container .terms-box .input-checkbox input + label{align-items: flex-start;}
+.signup-container .terms-box .terms-text{background: #fff;width: 100%;height: 200px;border: 1px solid #000;padding: 1.325rem;white-space: pre-line;line-height:1.5;overflow-y: scroll;font-size: 0.852rem;}
